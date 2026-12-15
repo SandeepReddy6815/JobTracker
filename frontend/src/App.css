@@ -1,0 +1,427 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f6fa;
+  color: #20243a;
+}
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #171b32;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  font-size: 25px;
+  margin-bottom: 55px;
+}
+
+.brand span {
+  color: #8b83ff;
+}
+
+.sidebar-label,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #9298b5;
+  margin-bottom: 18px;
+}
+
+.nav-item {
+  padding: 14px;
+  border-radius: 9px;
+  color: #b8bdd1;
+  margin-bottom: 10px;
+}
+
+.nav-item.active {
+  background: #34395d;
+  color: white;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  color: #9298b5;
+  font-size: 13px;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 28px;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  background: #e8e7ff;
+  color: #5145d8;
+  border-radius: 50%;
+  font-weight: bold;
+}
+
+.welcome {
+  background: linear-gradient(110deg, #5548df, #8175f5);
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #e4e1ff;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+  background: white;
+  border: 1px solid #eceef4;
+  border-radius: 13px;
+  padding: 22px;
+}
+
+.stat-card p {
+  color: #777d91;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  font-size: 29px;
+  margin-top: 12px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.5fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.panel-heading {
+  margin-bottom: 23px;
+}
+
+.panel-heading h2 {
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+
+.panel-heading p {
+  color: #858a9c;
+  font-size: 13px;
+}
+
+.job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job-form label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.job-form input,
+.job-form select,
+.job-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e1e4ed;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 13px;
+  outline: none;
+  background: white;
+}
+
+.job-form input:focus,
+.job-form select:focus,
+.job-form textarea:focus {
+  border-color: #7065eb;
+  box-shadow: 0 0 0 3px #eeedff;
+}
+
+.job-form textarea {
+  resize: vertical;
+}
+
+.primary-btn {
+  margin-top: 12px;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #5b4ee5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #4538c9;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th {
+  color: #858a9c;
+  font-size: 12px;
+  font-weight: 600;
+  background: #fafaff;
+}
+
+th, td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eff0f5;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status.applied {
+  background: #eaf0ff;
+  color: #405bc4;
+}
+
+.status.interview {
+  background: #fff4df;
+  color: #a66a08;
+}
+
+.status.selected {
+  background: #e5f8ed;
+  color: #16844a;
+}
+
+.status.rejected {
+  background: #ffe9e9;
+  color: #c43d3d;
+}
+
+.success {
+  color: #16844a;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.error {
+  color: #c43d3d;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.empty-state {
+  color: #858a9c;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+@media (max-width: 1050px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .sidebar {
+    width: 75px;
+    padding: 20px 10px;
+  }
+
+  .brand {
+    font-size: 14px;
+    margin-bottom: 35px;
+  }
+
+  .sidebar-label,
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .nav-item {
+    font-size: 11px;
+    padding: 10px 5px;
+    text-align: center;
+  }
+
+  .dashboard-main {
+    padding: 18px;
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h2 {
+    font-size: 23px;
+  }
+
+  .welcome {
+    padding: 22px;
+  }
+}
+
+.panel-heading h2 {
+  color: #20243a;
+  text-align: left;
+}
+
+.panel-heading p {
+  text-align: left;
+}
+
+.job-form label {
+  color: #343950;
+  text-align: left;
+}
+
+.job-form select {
+  color: #20243a;
+  background-color: #ffffff;
+}
+
+.stat-card h2 {
+  color: #20243a;
+}
+
+.welcome h2 {
+  color: #ffffff;
+  text-align: left;
+}
+
+.welcome p {
+  color: #e4e1ff;
+  text-align: left;
+}
+
+td button {
+  padding: 7px 11px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eeedff;
+  color: #5145d8;
+}
+
+td button:hover {
+  background: #dedcff;
+}
+
+td button:last-child {
+  background: #fff0f0;
+  color: #c43d3d;
+}
+
+td button:last-child:hover {
+  background: #ffe0e0;
+}
+
+td input,
+td select {
+  width: 100%;
+  min-width: 100px;
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+}
+.filter-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filter-controls input,
+.filter-controls select {
+  padding: 12px;
+  border: 1px solid #e1e4ed;
+  border-radius: 8px;
+  background: white;
+  font-size: 13px;
+  outline: none;
+}
+
+.filter-controls input {
+  flex: 1;
+  min-width: 0;
+}
+
+.filter-controls input:focus,
+.filter-controls select:focus {
+  border-color: #7065eb;
+  box-shadow: 0 0 0 3px #eeedff;
+}
+
+@media (max-width: 650px) {
+  .filter-controls {
+    flex-direction: column;
+  }
+}
+
+
