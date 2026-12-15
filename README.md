@@ -49,6 +49,7 @@ Users can add new job applications, view application details, update application
 ## 4. Project Structure
 
 JobTrack/
+│
 ├── backend/
 │   ├── config/
 │   │   └── db.js
@@ -60,6 +61,7 @@ JobTrack/
 │   │   └── applicationRoutes.js
 │   ├── server.js
 │   └── package.json
+│
 ├── frontend/
 │   ├── src/
 │   │   ├── services/
@@ -68,10 +70,12 @@ JobTrack/
 │   │   ├── App.css
 │   │   └── index.css
 │   └── package.json
+│
 ├── screenshots/
 │   ├── dashboard.png
 │   ├── add-application.png
 │   └── applications-list.png
+│
 ├── .gitignore
 ├── CODE0-ACTIVITIES.md
 └── README.md
