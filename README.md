@@ -48,22 +48,18 @@ Users can add new job applications, view application details, update application
 
 ## 4. Project Structure
 
-```text
 JobTrack/
-│
 ├── backend/
 │   ├── config/
 │   │   └── db.js
 │   ├── controllers/
-│   │   └── applicationController.js
+│   │   └── applicationControllers.js
 │   ├── models/
 │   │   └── Application.js
 │   ├── routes/
 │   │   └── applicationRoutes.js
-│   ├── .env
 │   ├── server.js
 │   └── package.json
-│
 ├── frontend/
 │   ├── src/
 │   │   ├── services/
@@ -72,10 +68,13 @@ JobTrack/
 │   │   ├── App.css
 │   │   └── index.css
 │   └── package.json
-│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── add-application.png
+│   └── applications-list.png
 ├── .gitignore
+├── CODE0-ACTIVITIES.md
 └── README.md
-```
 
 ## 5. Application Architecture
 
@@ -110,7 +109,7 @@ Base URL: `http://localhost:5000/api/applications`
 
 ```bash
 git clone https://github.com/SandeepReddy6815/JobTracker.git
-cd JobTrack
+cd JobTracker
 ```
 
 ### Backend setup
@@ -150,19 +149,47 @@ Open the Vite URL shown in your terminal, usually:
 
 `http://localhost:5173`
 
-## 8. Testing
+## 8. Testing and Verification
 
-The backend CRUD endpoints were tested using Postman.
+The application was manually tested to verify its core functionality.
 
-The frontend was tested for:
-- Adding applications.
-- Displaying saved applications.
-- Editing application details.
-- Deleting applications.
+**Backend testing:**
+- GET – Retrieve all applications.
+- POST – Create a new application.
+- PUT – Update an existing application.
+- DELETE – Delete an application.
+- MongoDB Atlas connection and data persistence verified.
 
-Search, filters, and dashboard statistics should also be verified before final submission.
+**Frontend testing:**
+- Add, view, edit and delete applications.
+- Search by company, position and location.
+- Filter applications by status.
+- Verify dashboard statistics and application pipeline.
+- Verify saved data remains available after refreshing the page.
 
-## 9. Future Enhancements
+**Build verification:**
+- Frontend production build completed successfully.
+- Backend startup and database connection verified.
+
+No automated test suite is currently configured.
+
+## 9. Code0 AI-Assisted Development
+
+Code0 was used as an AI-assisted development and review tool during the project.
+
+The following activities were performed:
+
+1. Backend security and CRUD code review.
+2. React frontend code review.
+3. API integration and error-handling review.
+4. Build and testing verification.
+5. Final assessment readiness review.
+
+Code0 was used to identify potential issues and suggest improvements. Findings were reviewed independently, and selected changes were implemented and verified.
+
+The activity details and outcomes are documented in `CODE0-ACTIVITIES.md`.
+
+## 10. Future Enhancements
 
 - User authentication and login.
 - Application reminders and notifications.
@@ -170,7 +197,7 @@ Search, filters, and dashboard statistics should also be verified before final s
 - Resume management.
 - Deployment to a cloud platform.
 
-## 10. Author
+## 11. Author
 
 Sandeep Reddy
 
@@ -180,7 +207,7 @@ Developed as a MERN Stack practical assessment project.
 **Category:** Full Stack Web Development  
 **Technologies:** MongoDB, Express.js, React.js, Node.js
 
-## 11. Screenshots
+## 12. Screenshots
 
 ### Dashboard
 ![JobTrack Dashboard](screenshots/dashboard.png)
